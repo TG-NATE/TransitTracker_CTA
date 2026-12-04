@@ -1,5 +1,7 @@
 # CTA Bus Tracker
 
+![CTA Bus Tracker e-ink display](CTA_Tracker_Display.jpg)
+
 A real-time Chicago bus arrival board built on an ESP32 and a 4.2" e-ink display. It pulls live predictions from the CTA Bus Tracker API for the stops you choose, groups them by route, and refreshes the screen at a configurable interval (default 180 s, constrained 60–900 s).
 
 ## How it works
